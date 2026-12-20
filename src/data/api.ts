@@ -51,6 +51,8 @@ export const CHANGELOG_PATHS: Record<string, string> = {
   // yml 不走 Alist：changelog 与客户端源码同仓（新账号 xiaoyun686xy/Yun-ME-FRP-Launcher）
   // 用 jsDelivr 镜像而非 raw.githubusercontent.com —— 后者在国内网络下经常直接超时，前端 fetch 会一直失败
   yml: "https://gcore.jsdelivr.net/gh/xiaoyun686xy/Yun-ME-FRP-Launcher@main/meta/changelog.json",
+  // gr：changelog 与客户端源码同仓（Guoran-11/MeFrp-GR-Client），同样走 jsDelivr 镜像
+  gr: "https://gcore.jsdelivr.net/gh/Guoran-11/MeFrp-GR-Client@main/meta/changelog.json",
 };
 
 /** 获取指定产品的 changelog URL */
