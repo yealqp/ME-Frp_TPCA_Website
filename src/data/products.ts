@@ -177,6 +177,25 @@ const productBases: ProductBase[] = [
       "本地客户端一键下载托管，独立运行日志页面，支持开机自启与关闭到托盘",
     ],
   },
+  {
+    id: "gr",
+    name: "MeFrp-GR-Client",
+    author: "Guoran_11",
+    description:
+      "基于 Go + Wails v3 开发的 ME Frp 原生桌面客户端，单文件绿色运行，支持账号/Token 登录、隧道管理与官方 mefrpc 自动更新。",
+    icon: "/images/icon/gr-logo-128.png",
+    screenshot:
+      "https://openlist.guo-ran.top:5244/d/MeFrp-GR-Client/images/screenshot-dashboard.png",
+    link: "/docs/gr",
+    tags: ["Go", "Wails v3", "Windows", "原生桌面", "简洁易上手"],
+    features: [
+      "隧道全生命周期：创建、编辑、启停、强制下线、删除",
+      "官方 mefrpc 自动下载与 SHA-256 校验",
+      "账号密码 + Token 双登录，支持人机验证",
+      "签到、公告、流量统计与用户中心",
+      "FRPC 实时日志面板，异常退出自动重启",
+    ],
+  },
 ];
 
 /** 客户端产品总数（从静态定义自动推导） */
