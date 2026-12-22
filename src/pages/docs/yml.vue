@@ -16,6 +16,7 @@
         <span class="px-2 py-1 text-xs font-medium rounded-full bg-blue-500/20 text-blue-400">.NET 10</span>
         <span class="px-2 py-1 text-xs font-medium rounded-full bg-green-500/20 text-green-400">Windows</span>
         <span class="px-2 py-1 text-xs font-medium rounded-full bg-purple-500/20 text-purple-400">免安装</span>
+        <span class="px-2 py-1 text-xs font-medium rounded-full bg-cyan-500/20 text-cyan-400">SSL 证书（Beta）</span>
       </div>
     </div>
 
@@ -64,6 +65,10 @@
               <li class="flex items-start space-x-2">
                 <UIcon name="i-lucide-check-circle" class="size-4 text-primary-400 mt-0.5 flex-shrink-0" />
                 <span>本地客户端一键下载托管，独立运行日志页面，支持开机自启与关闭到托盘</span>
+              </li>
+              <li class="flex items-start space-x-2">
+                <UIcon name="i-lucide-check-circle" class="size-4 text-primary-400 mt-0.5 flex-shrink-0" />
+                <span>SSL 证书（Beta）：内置 ACME 客户端，支持证书自动签发、DNS-01 自动验证与自动续签</span>
               </li>
             </ul>
           </div>
@@ -284,6 +289,27 @@
             便携模式下数据保存在程序同目录的 <code class="text-primary-400">data</code> 文件夹（不可写时回退到用户目录），
             包含加密的登录会话、应用设置与手动保存的配置文件；启动隧道产生的临时配置写入临时目录并在读取后立即删除。
           </p>
+        </div>
+
+        <div class="bg-white/5 rounded-lg p-4 hover:bg-white/10 transition-smooth">
+          <h3 class="text-lg font-semibold text-white mb-2 flex items-center gap-2">
+            <UIcon name="i-lucide-shield-check" class="size-5 text-primary-400" />
+            SSL 证书
+            <span class="px-2 py-0.5 text-xs font-medium rounded-full bg-yellow-500/20 text-yellow-400">Beta</span>
+          </h3>
+          <p class="text-gray-300 text-sm mb-3">
+            左侧「SSL 证书」页内置 ACME 客户端，可为自有域名自动申请与续签证书：支持 Let's Encrypt、ZeroSSL、LiteSSL 与自定义 ACME Directory，
+            使用 DNS-01 验证（Cloudflare / DNSPod / 阿里云 DNS 自动添加记录，或手动 TXT），支持通配符与多域名证书。
+          </p>
+          <p class="text-gray-300 text-sm mb-3">
+            每张证书可单独设置续签提前天数与密钥算法（RSA 2048/3072/4096、ECDSA P-256/P-384/P-521），支持全局与单证书自动续签；
+            签发成功后可将 PEM 导出到本地，或自动/手动上传到 ME Frp 证书库供 HTTPS 隧道使用。私钥、EAB 与 DNS 凭据均以 Windows DPAPI 加密保存。
+          </p>
+          <div class="p-3 rounded-lg bg-yellow-500/10 border border-yellow-500/20">
+            <p class="text-yellow-300 text-xs">
+              Beta 功能提示：证书签发与续签尚处于测试阶段，未使用真实 CA 账户与真实 DNS 凭据完成线上签发验证，请先谨慎评估后再用于生产环境。
+            </p>
+          </div>
         </div>
       </div>
     </div>
