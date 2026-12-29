@@ -51,7 +51,7 @@ const DEFAULT_VERSIONS: VersionData = {
   fd: "v1.4.23",
   itml: "v1.0.0",
   yml: "v1.0.0",
-  gr: "v1.0.0",
+  gr: "v2.1.0",
 };
 
 /**
